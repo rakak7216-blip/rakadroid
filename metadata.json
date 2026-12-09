@@ -1,0 +1,6 @@
+{
+  "name": "RakaDroid",
+  "description": "AMOLED power-user Android suite for root diagnostics, hardware & camera specs, 403-fixed yt-dlp downloading, ethical hacking roadmap, remote boot image dumping, and biometric lock.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
